@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        function avg_grade_calc(project,quiz,midterm,finals,activities){
+
+            project_g = project*.25;
+        
+            quiz_g = quiz*.15;
+        
+            midterm_g = midterm*.25;
+        
+            final_g = finals*.25;
+        
+            act_g = activities*.10;
+        
+            avg_grade = (project_g + quiz_g + midterm_g + final_g + act_g);
+        
+            console.log("Calculated Grade:", avg_grade);
+
+            if (avg_grade >= 75) {
+                console.log("Pass")
+            }else{
+                console.log("Fail")
+            }
+
+            return avg_grade
+
+        };
+        
+        avg_grade_calc(85,90,70,70,70);
+    </script>
+</body>
+</html>
